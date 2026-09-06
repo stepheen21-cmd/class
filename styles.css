@@ -222,7 +222,8 @@ nav li > a img {
 
         @media (max-width: 840px) {
             max-width: 400px;
-        }
+        
+          }
 
          img {
                 width: 75px;
@@ -238,7 +239,7 @@ nav li > a img {
             }
     
 
-    img:nth-of-type(1) {
+            img:nth-of-type(1) {
                 transition: transform 200ms ease-out;
 
                 &:hover {
@@ -331,7 +332,7 @@ nav li > a img {
                 }
    
             }
-        }
+    }
 
 
 
@@ -342,6 +343,68 @@ nav li > a img {
     justify-content: center;
     align-items: center;
     gap: 15px;
+   
+    .special__texts {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+
+            @media (max-width: 840px) {
+                gap: 10px;
+            }
+
+            &>div {
+                background-color: rgba(253, 212, 124, 0.597);
+                font-size: 6rem;
+                border-radius: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+                padding: 0px 30px;
+
+                @media (max-width: 840px) {
+                    font-size: 3rem;
+                    gap: 5px;
+                    padding: 0px 15px;
+                }
+
+                @media (max-width: 450px) {
+                    font-size: 2rem;
+                }
+            }
+
+            .dot {
+                width: 30px;
+                height: 30px;
+                border-radius: 100%;
+                background-color: rgba(186, 120, 15, 0.716);
+
+                @media (max-width: 840px) {
+                    width: 20px;
+                    height: 20px;
+                }
+
+                @media (max-width: 450px) {
+                    width: 10px;
+                    height: 10px;
+                }
+            }
+
+            h2 {
+                font-size: 6rem;
+                letter-spacing: -0.2rem;
+
+                @media (max-width: 840px) {
+                    font-size: 3rem;
+                }
+
+                @media (max-width: 450px) {
+                    font-size: 2rem;
+                }
+            }
+        }
 
     .hero_btn {
         display: flex;
@@ -431,12 +494,15 @@ nav li > a img {
         }
    }
 
+.team_work {
+    font-size: 3.5rem;
+    padding-left: 30px;
 
-.container h2 {
-  font-size: 60px;
-  font-weight: 700;
-  margin: 100px;
+            @media (max-width: 840px) {
+                font-size: 2rem;
+            }
 }
+
 
 .top-section {
   display: grid;
