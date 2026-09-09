@@ -183,7 +183,7 @@ nav li > a img {
 
 
 
-@media (max-width: 380px) {
+@media (max-width: 460px) {
 
     nav {
         display: none;
@@ -220,8 +220,8 @@ nav li > a img {
         align-items: center;
         justify-content: flex-start;
 
-        @media (max-width: 840px) {
-            max-width: 400px;
+        @media (max-width: 460px) {
+            max-width: 460px;
         
           }
 
@@ -229,11 +229,11 @@ nav li > a img {
                 width: 75px;
                 height: 75px;
 
-                @media (max-width: 840px) {
+                @media (max-width: 460px) {
                     scale: 70%;
                 }
 
-                @media (max-width: 450px) {
+                @media (max-width: 460px) {
                     scale: 50%;
                 }
             }
@@ -256,7 +256,7 @@ nav li > a img {
                     transform: rotate(15deg);
                 }
 
-                @media (max-width: 840px) {
+                @media (max-width: 460px) {
                     left: 45px;
                 }
             }
@@ -270,7 +270,7 @@ nav li > a img {
                     transform: rotate(15deg);
                 }
 
-                @media (max-width: 840px) {
+                @media (max-width: 460px) {
                     left: 90px;
                 }
             }
@@ -285,7 +285,7 @@ nav li > a img {
                 }
 
 
-                @media (max-width: 840px) {
+                @media (max-width: 460px) {
                     left: 140px;
                 }
             }
@@ -299,7 +299,7 @@ nav li > a img {
                     transform: rotate(15deg);
                 }
 
-                @media (max-width: 840px) {
+                @media (max-width: 460px) {
                     left: 185px;
                 }
             }
@@ -313,7 +313,7 @@ nav li > a img {
                     transform: rotate(15deg);
                 }
 
-                @media (max-width: 840px) {
+                @media (max-width: 460px) {
                     left: 230px;
                 }
             }
@@ -327,7 +327,7 @@ nav li > a img {
                     transform: rotate(15deg);
                 }
 
-                 @media (max-width: 840px) {
+                 @media (max-width: 460px) {
                     left: 280px;
                 }
    
@@ -343,6 +343,19 @@ nav li > a img {
     justify-content: center;
     align-items: center;
     gap: 15px;
+
+   }
+        @media (max-width:460px) {
+            .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 550;
+            line-height: 1.05;
+            padding-top: 10px;
+            }
+        }
+    
+
+   
    
     .special__texts {
             display: flex;
@@ -350,7 +363,7 @@ nav li > a img {
             justify-content: center;
             gap: 20px;
 
-            @media (max-width: 840px) {
+            @media (max-width: 460px) {
                 gap: 10px;
             }
 
@@ -364,14 +377,14 @@ nav li > a img {
                 gap: 20px;
                 padding: 0px 30px;
 
-                @media (max-width: 840px) {
-                    font-size: 3rem;
+                @media (max-width: 460px) {
+                    font-size: 2.1rem;
                     gap: 5px;
-                    padding: 0px 15px;
+                    padding: 0px 10px;
                 }
 
-                @media (max-width: 450px) {
-                    font-size: 2rem;
+                @media (max-width: 460px) {
+                    font-size: 2.1rem;
                 }
             }
 
@@ -381,7 +394,7 @@ nav li > a img {
                 border-radius: 100%;
                 background-color: rgba(186, 120, 15, 0.716);
 
-                @media (max-width: 840px) {
+                @media (max-width: 460px) {
                     width: 20px;
                     height: 20px;
                 }
@@ -394,7 +407,7 @@ nav li > a img {
 
             h2 {
                 font-size: 6rem;
-                letter-spacing: -0.2rem;
+                letter-spacing: -0.1rem;
 
                 @media (max-width: 840px) {
                     font-size: 3rem;
@@ -409,6 +422,10 @@ nav li > a img {
     .hero_btn {
         display: flex;
         gap: 15px;
+        @media (max-width: 460px) {
+            display: grid;
+            padding: 10px 10px;
+        }
 
     }
 
@@ -423,6 +440,9 @@ nav li > a img {
             &:hover {
                 background-color: rgb(4, 71, 138);
             }
+            @media (max-width: 460px) {
+                padding: 10px 80px;
+            }
         }
 
         button:nth-child(2) {
@@ -434,6 +454,9 @@ nav li > a img {
             font-size: 1rem;
             &:hover {
                 background-color: rgb(242, 251, 255)
+            }
+             @media (max-width: 460px) {
+                padding: 10px 80px;
             }
         }
         
@@ -450,9 +473,14 @@ nav li > a img {
         word-spacing: 1px;
         font-weight: 100; 
         text-align: center;
+           
+        @media (max-width:460px) {
+           font-size: 1rem;
+           font-weight: 100;
+        }
     }
     
-   }
+   
 
    .vid_container {
       display: flex;
@@ -473,6 +501,15 @@ nav li > a img {
       }
    }
 
+      @media (max-width: 460px) {
+        .vid {
+            display: none;
+        }
+    }
+   
+
+   
+
    .trusted_companies {
         display: flex;
         flex-direction: column;
@@ -480,11 +517,17 @@ nav li > a img {
         align-items: center;
         gap: 15px;
         margin-top: 110px;
+        
 
     p {
         color: rgba(137, 136, 136, 0.982);
         font-size: 0.9rem;
         text-align: center;
+    }
+    @media (max-width: 460px) {
+        p {
+            margin-top: -190px;   
+        }
     }
 
     img {
@@ -496,10 +539,12 @@ nav li > a img {
 
 .team_work {
     font-size: 3.5rem;
-    padding-left: 30px;
+    padding: 90px 100px 5px 90px;
 
-            @media (max-width: 840px) {
+            @media (max-width: 460px) {
                 font-size: 2rem;
+                padding-left: 5px;
+                margin-top: -80px;
             }
 }
 
@@ -587,7 +632,10 @@ nav li > a img {
                 @media (max-width: 840px) {
                     display: flex;
                     align-items: center;
-                    gap: 20px;
+                    font-size: 0.8rem;
+                    font-weight: 600;
+                    oferflow: hidden;
+                    gap: 8px;
                 }
 
                 img {
@@ -698,12 +746,31 @@ nav li > a img {
         }
         
     }
+    
  
     h3 {
       font-size: 2.8rem;
       font-weight: 780;
     }
+
+    @media (max-width: 460px) {
+        .bottom {
+            display: flex;
+            padding: 50px;
+           }
+        h3{
+            font-size: 1.7rem;
+        }
+        .bottom_button {
+            display: grid;
+        }
+        .bottom_button button {
+            width: 100%;
+            padding: 5px 30px;
+        }
+    }
 }
+
 
 
 footer {
